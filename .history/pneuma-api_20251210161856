@@ -1,0 +1,6 @@
+pneuma-api/
+  main.py
+  pneuma_lstm_multi.h5
+  pneuma_scaler.pkl
+  pneuma_config.json
+  requirements.txt

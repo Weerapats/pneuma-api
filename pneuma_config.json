@@ -1,0 +1,1 @@
+{"window": 12, "features": ["Glucose", "delta", "roc", "rolling_mean_5", "rolling_std_5", "cv_12", "dist_to_hypo", "hour", "is_night"], "horizons": ["5m", "10m", "15m", "30m", "60m"]}
